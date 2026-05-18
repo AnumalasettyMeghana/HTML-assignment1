@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Meghana Profile</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    font-family: Arial;
+    margin:0;
+    background: linear-gradient(to right,#dfe9f3,#ffffff);
+}
+
+/* Header */
+.header{
+    text-align:center;
+    background:linear-gradient(to right,#4facfe,#00f2fe);
+    color:white;
+    padding:25px;
+}
+
+/* Navbar (text links) */
+.navbar{
+    background:#007BFF;
+    text-align:center;
+    padding:10px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.navbar a:hover{
+    text-decoration:underline;
+}
+
+/* Sections */
+section{
+    display:none;
+    margin:20px;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Show first section */
+#about{
+    display:block;
+}
+
+h2{
+    color:#007BFF;
+}
+
+/* Skills */
+.skill{
+    background:#e3f2fd;
+    padding:8px;
+    margin:5px;
+    display:inline-block;
+    border-radius:15px;
+}
+
+/* Project cards */
+.project-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.project-card{
+    flex:1 1 45%;
+    background:#f8fbff;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Email button */
+.btn{
+    background:#007BFF;
+    color:white;
+    padding:10px;
+    border-radius:20px;
+    text-decoration:none;
+}
+
+</style>
+
+<script>
+function showSection(id){
+    let sections = document.querySelectorAll("section");
+    sections.forEach(sec => sec.style.display = "none");
+
+    document.getElementById(id).style.display = "block";
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- Header -->
+<div class="header">
+    <h1>Meghana Anumalasetty</h1>
+    <p>Project Engineer at Wipro</p>
+</div>
+
+<!-- Navbar -->
+<div class="navbar">
+    <a onclick="showSection('about')">About</a>
+    <a onclick="showSection('skills')">Skills</a>
+    <a onclick="showSection('education')">Education</a>
+    <a onclick="showSection('projects')">Projects</a>
+    <a onclick="showSection('Internships')">Internships</a>
+    <a onclick="showSection('contact')">Contact</a>
+</div>
+
+<!-- About -->
+<section id="about">
+<h2>About Me</h2>
+<p>I am a dedicated Project Engineer currently working at Wipro, with a strong foundation in Python, IoT, VLSI, and frontend technologies. I am passionate about exploring core technical domains and applying my knowledge to develop efficient and practical solutions.</p>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+<h2>Skills</h2>
+<span class="skill">Python</span>
+<span class="skill">MySQL</span>
+<span class="skill">Linux</span>
+<span class="skill">IoT</span>
+<span class="skill">VLSI</span>
+<span class="skill">AWS</span>
+<span class="skill">Embedded Systems</span>
+</section>
+
+<!-- Education -->
+<section id="education">
+<h2>Education</h2>
+<p><b>B.Tech -</b> Narasaraopeta Engineering College</p>
+<p>CGPA: 8.2</p>
+<p><b>Intermediate-</b> Sri chaitanya Junior College</p>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+<h2>Projects</h2>
+<div class="project-container">
+
+<div class="project-card">
+<h3><b>Employee Management System</b></h3>
+<p>CRUD operations with login system.</p>
+<p>Developed a wed based with full crud operations.</p>
+<p>Implemented login and role based access for employee data management.</p>
+<p>Integrated java backend with MySQL and designed responsive UI using HTML&CSS.</p>
+</div>
+
+<div class="project-card">
+<h3><b>Water level management of Dams using IoT:</b></h3>
+<p>Real-time dam monitoring with alerts.</p>
+<p> Technologies used:Arduino,GSM,IoT sensors.</p>
+<p> Developed a real -time dam monitoring system with automated gate control.</p>
+<p>Implemented GSM alerts and buzzer/LCD warnings for flood prevention.</p>
+</div>
+
+</div>
+
+</section>
+<section id="Internships">
+    <h2>Internships</h2>
+    <p>VLSI Intern -Blackbuck Engineers</p>
+    <p>IoT Intern-SkillDzire</p>
+    <p>Virtual AI/ML Intern-AICTE&Google</p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<h2>Contact</h2>
+
+<p>Personal Email:</p>
+<a href="mailto:ameghana159@gmail.com" class="btn">Send Mail</a>
+
+<br><br>
+
+<p>Work Email:</p>
+<a href="mailto:meghana.anumalasetty@wipro.com" class="btn">Send Mail</a>
+
+</section>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
